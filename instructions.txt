@@ -1,0 +1,18 @@
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS C:\Users\user\Documents\Eafit - Jepg\Semestre X\Sistemas Intensivos en Datos\Lab 3> .\lab3-pine\Scripts\Activate.ps1
+
+deeactivate
+
+
+--for ollama
+ollama list
+
+# para hacer pull
+ollama pull mistral:7b-instruct
+ollama pull mistral
+
+test para ollama -> py
+
+comando de test:
+ollama run mistral/mistral-7b-instruct
+

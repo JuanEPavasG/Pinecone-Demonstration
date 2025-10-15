@@ -1,0 +1,3 @@
+pip install pinecone
+pip install sentence_transformers
+pip install numpy==1.26.4
